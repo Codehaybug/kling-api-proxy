@@ -1,0 +1,9 @@
+{
+  "name": "kling-api-proxy",
+  "version": "1.0.0",
+  "description": "Proxy API for Mailsac to use with Kling automation script.",
+  "main": "index.js",
+  "dependencies": {
+    "axios": "^1.7.2"
+  }
+}
